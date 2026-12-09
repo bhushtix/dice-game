@@ -55,7 +55,8 @@
   },
   "devDependencies": {
     "husky": "~9.1.6",
-    "lint-staged": "~13.2.2"
+    "lint-staged": "~13.2.2",
+    "rocketh": "^0.26.3"
   },
   "packageManager": "yarn@4.13.0",
   "engines": {

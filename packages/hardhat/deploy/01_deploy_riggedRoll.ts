@@ -5,7 +5,7 @@ export default deployScript(
     const diceGame = env.get("DiceGame");
     const diceGameAddress = diceGame.address;
 
-    // Uncomment to deploy RiggedRoll contract
+    // //Uncomment to deploy RiggedRoll contract
     // const riggedRoll = await env.deploy("RiggedRoll", {
     //   account: env.namedAccounts.deployer,
     //   artifact: artifacts.RiggedRoll,
